@@ -24,13 +24,16 @@ require_once 'auth_check.php';
         <li id="scrap" onclick="scrap()">Scrap</li>
         <li id="scrap" onclick="scrapDB()">Scrap Orders</li>
         <li id="complain" onclick="complain()">View Complains</li>
-        <!-- <li id="scrap" onclick="scrap()">Collect Scrap</li> -->
+        <li id="scrap" onclick="scrap()">Collect Scrap</li>
         <li id="driver" onclick="driver()">Drivers Requests</li>
         <li id="activeDriver" onclick="activeDriver()">Active Drivers</li>
         <li id="logout" onclick="logout()">Logout</li>
       </ul>
     </section>
     <section id="right"></section>
+    
+      
+      <div id="dynamic-content" style="display:none;"></div>
     <script src="adminscripts.js"></script>
   </body>
 </html>

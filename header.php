@@ -16,7 +16,7 @@ if(session_status() == PHP_SESSION_NONE) {
             <ul>
           
               <li class="active"><a href="index.php">Home</a></li>
-              <li><a href="index.html">About Us</a></li>
+              <li><a href="aboutus.php">About Us</a></li>
               <li><a href="driverform.html">Become A Driver</a></li>
               <?php
               if(!isset($_SESSION['username'])){
@@ -26,7 +26,6 @@ if(session_status() == PHP_SESSION_NONE) {
               <li><a href="index.php">Hello <?php echo $_SESSION['username']?></a></li>
               <li><a href="logout.php">Logout</a></li>
              <?php } ?>
-             <li><a href="scrap_cart.php"><i class="fa fa-shopping-cart" style="font-size:36px"></i></a></li>
               </ul>
            
           </div>

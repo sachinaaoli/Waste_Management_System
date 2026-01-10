@@ -13,7 +13,7 @@
 
         <div class="bcol2">
             <p>
-                Write<br>
+                <br>
                 wastemanagement@gmail.com
             </p>
         </div>

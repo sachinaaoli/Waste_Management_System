@@ -1,53 +1,84 @@
+/* headerfooter.css */
 * {
   padding: 0%;
   margin: 0%;
   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  box-sizing: border-box; /* Added for better layout control */
 }
+
+/* Added body rule to add padding for the header */
+body {
+  padding-top: 10%; /* Matches header height */
+  background-color: #f4f7f6; /* Light background for the whole site */
+}
+
 header {
   height: 10%;
   width: 100%;
+  /* Added fixed position, white background, and shadow */
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #8ce669;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1000;
 }
 .topleft {
   height: 100%;
   width: 47%;
   float: left;
-
+  /* Centering text vertically */
+  display: flex;
+  align-items: center;
 }
 .topleft p {
-  padding-top: 5%;
+  padding-top: 0; /* Removed padding */
   padding-left: 10%;
   font-size: 30px;
+  font-weight: 700;
+  color: #2E8B57; /* THEME: Primary Green */
 }
 .topright {
   float: right;
   height: 100%;
   width: 53%;
-
+  /* Centering nav vertically */
+  display: flex;
+  align-items: center;
 }
 .topright ul {
-  padding-top: 1%;
+  padding-top: 0; /* Removed padding */
   padding-left: 7%;
 }
 .topright ul li {
   display: inline-block;
   padding: 20px;
   font-size: 20px;
-  background-position: right bottom;
 }
+/* Replaced background wipe with a cleaner color change */
+.topright ul li:hover a { /* Target the link on hover */
+  color: #2E8B57; /* THEME: Primary Green */
+  transition: 0.3s ease;
+}
+/* Removed old hover rule */
 .topright ul li:hover {
-  background: linear-gradient(to right, green 50%, white 50%);
-  background-size: 200% 100%;
-  background-position: left bottom;
-  transition: 1s ease;
+  background: none;
+  transition: none;
 }
+
 a {
-  color: black;
+  color: #333333; /* THEME: Dark text */
   text-decoration: none;
 }
+
 footer {
-  height: 20%;
+  height: auto; /* Changed height to auto for content */
   width: 100%;
   margin-left: 0%;
+  clear: both; /* Added clear */
+  background-color:  #8ce669; /* THEME: Dark footer */
+  color: #f0f0f0;
+  padding: 40px 0; /* Added padding */
 }
 .bottomleft {
   height: 100%;
@@ -55,9 +86,10 @@ footer {
   float: left;
 }
 .bottomleft p {
-  padding-top: 5%;
+  padding-top: 0; /* Removed padding */
   text-align: left;
   margin-left: 5%;
+  color: #070606; /* THEME: Light text for dark footer */
 }
 .bottomright {
   height: 100%;
@@ -75,5 +107,14 @@ footer {
 .bottomright .bcol1 p,
 .bcol2 p,
 .bcol3 p {
-  padding-top: 15%;
+  padding-top: 0; /* Removed padding */
+  color: #060404; /* THEME: Light text for dark footer */
+}
+/* Added styles for links in footer */
+.bottomright a {
+  color: #080707;
+  transition: color 0.3s;
+}
+.bottomright a:hover {
+  color: #645fb2; /* THEME: Green hover */
 }

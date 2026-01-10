@@ -184,13 +184,11 @@ window.onclick = function(event) {
     </div>
     <div style="width: 50%; float: left;">
       <h3>BOOK A PICK UP</h3><br><br>
-      +977 9810035661
+      +977 9847592389
     </div>
   </center>
 </div>
 
 <br><br><br><br><br>
 
-<?php
-include_once "footer.php";
-?>
+
